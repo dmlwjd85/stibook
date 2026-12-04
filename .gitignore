@@ -1,0 +1,28 @@
+# 의존성·빌드 결과 (기술 스택이 정해지면 필요에 따라 보탬)
+node_modules/
+dist/
+build/
+.out/
+coverage/
+
+# 비밀값·로컬 설정 (예시는 올릴 수 있음)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+*.keystore
+*.jks
+
+# 로그·임시 파일
+*.log
+*.local
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# 도구 캐시
+.cache/
+.firebase/
